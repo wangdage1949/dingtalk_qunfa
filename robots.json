@@ -1,0 +1,41 @@
+{
+  "_说明": "钉钉机器人配置文件。可在面板里点「管理机器人」直接改，也可以手工编辑本文件。enabled=false 表示暂停该群，不会发送。",
+  "_字段说明": {
+    "name": "机器人唯一标识，用于 --robot 指定和日志显示（不能重名）",
+    "desc": "描述/备注，随便写，只用于面板显示，不会发到群里",
+    "enabled": "true 启用 / false 停用",
+    "access_token": "机器人 Webhook 里 access_token= 后面那串",
+    "secret": "加签密钥，SEC 开头；不用加签就留空",
+    "at_all": "该群默认是否 @所有人",
+    "at_mobiles": "该群默认 @ 的手机号列表"
+  },
+
+  "defaults": {
+    "timeout": 10,
+    "max_retry": 3,
+    "retry_delay": 2.0,
+    "send_interval": 3.0,
+    "max_text_len": 3500
+  },
+
+  "robots": [
+    {
+      "name": "主群",
+      "desc": "主通知群（描述可改成你认得出来的名字）",
+      "enabled": true,
+      "access_token": "token",
+      "secret": "sec",
+      "at_all": false,
+      "at_mobiles": []
+    },
+    {
+      "name": "示例-第二个群",
+      "desc": "复制本段改 token 即可新增一个群",
+      "enabled": false,
+      "access_token": "在这里填第二个群的 access_token",
+      "secret": "在这里填第二个群的 SEC 密钥",
+      "at_all": false,
+      "at_mobiles": []
+    }
+  ]
+}
