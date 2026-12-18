@@ -3,6 +3,10 @@
 钉钉群发面板 · 使用说明
 ========================================
 
+<img width="1022" height="832" alt="image" src="https://github.com/user-attachments/assets/3ab5b843-1b69-4757-8bdd-e9d19676199a" />
+<img width="778" height="591" alt="image" src="https://github.com/user-attachments/assets/103aa580-cf9f-42c0-b3a9-044ae1c7b2d7" />
+
+
 一、启动
   双击「钉钉群发面板.exe」即可，无需安装 Python。
 
